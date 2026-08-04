@@ -1,226 +1,104 @@
-# 🚀 Node.js + Express.js + MongoDB (Mongoose)
+# Backend Development with Node.js, Express.js, and MongoDB
 
-## REST API Syllabus – **20 Lectures** (Beginner Friendly)
+Welcome to this comprehensive, beginner-friendly course on building backend web applications and REST APIs. Over the course of 20 structured lectures, we will transition from absolute programming basics to building a secure, database-backed web service from scratch.
 
-## 🎯 Course Objective
-
-After completing these 20 lectures, a student will be able to:
-
-* Build a simple RESTful API
-* Use Express.js for routing
-* Connect MongoDB using Mongoose
-* Perform CRUD operations
-* Add basic validation
-* Implement simple authentication middleware
-* Apply pagination
-* Test APIs using Postman
+This syllabus is specifically designed to teach the fundamentals of modern backend engineering. To align with current industry standards, we build our applications using **ES Modules (`import`/`export` syntax)** rather than the older CommonJS (`require` syntax).
 
 ---
 
-## 🧠 Module 1: Node.js Fundamentals (Lectures 1–3)
+## Course Learning Objectives
 
-### **Lecture 1 – Introduction to Node.js**
-
-* What is Node.js?
-* Node.js vs Browser JavaScript
-* How Node.js works (V8 Engine – basic idea)
-* Install Node.js and npm
-* Run first Node.js program
-
----
-
-### **Lecture 2 – Modules and Project Setup**
-
-* What are modules?
-* `require()` and `module.exports`
-* Basic project folder structure
-* Initialize project using `npm init`
-* Install and use `nodemon`
+By the end of this course, you will be able to:
+* Design and build robust, production-ready RESTful APIs.
+* Use **Express.js** to handle routing, incoming request parameters, and JSON payloads.
+* Configure modern Node.js projects utilizing **ES Modules**.
+* Model application data and integrate database logic with **MongoDB** and **Mongoose**.
+* Write custom **middleware** to handle tasks like authentication, logging, and error handling.
+* Implement server-side validation and security filters.
+* Apply search, filtering, and database pagination.
+* Test and document your APIs professionally using **Postman**.
 
 ---
 
-### **Lecture 3 – Basic Server and JSON**
+## Course Outline
 
-* What is a server?
-* What is a port?
-* Create a basic Express server
-* Send JSON responses
+### Module 1: Node.js Fundamentals (Lectures 1–3)
+* **Lecture 1: Introduction to Node.js**
+ * Core concepts of Node.js and the server-side runtime.
+ * Node.js vs. Browser-based JavaScript.
+ * Setting up Node.js and running your first backend script.
+* **Lecture 2: Modules and Project Setup**
+ * Organizing code with ES Modules (`import` & `export`).
+ * Creating a project directory and initializing it with `package.json`.
+ * Setting up hot-reloading with `nodemon`.
+* **Lecture 3: Basic Server and JSON**
+ * What is a server and how ports work.
+ * Creating a basic HTTP server using Express.
+ * Sending structured JSON responses back to the client.
 
----
+### Module 2: Express.js Core (Lectures 4–8)
+* **Lecture 4: Express.js Basics**
+ * The role of frameworks in backend development.
+ * Understanding the Request (`req`) and Response (`res`) lifecycle.
+ * Setting up clean, readable server entry points.
+* **Lecture 5: Routing**
+ * Handling different HTTP methods: GET, POST, PUT, and DELETE.
+ * Extracting values from URL path parameters (`req.params`) and query parameters (`req.query`).
+* **Lecture 6: REST API Design Concepts**
+ * The architectural constraints of REST.
+ * Understanding resources, URIs, and standard HTTP response status codes.
+* **Lecture 7: Request Body and Postman**
+ * Reading incoming JSON data using `express.json()` middleware.
+ * Testing write operations (POST/PUT) using Postman.
+* **Lecture 8: Project Structure and Clean Code**
+ * Organizing routes, controllers, and business logic.
+ * Implementing the Separation of Concerns principle.
 
-## 🚦 Module 2: Express.js Core (Lectures 4–8)
+### Module 3: MongoDB & Mongoose (Lectures 9–12)
+* **Lecture 9: MongoDB Basics**
+ * SQL vs. NoSQL databases.
+ * Collections, documents, and flexible JSON schema designs.
+ * Setting up a cloud-hosted cluster with MongoDB Atlas.
+* **Lecture 10: Mongoose Introduction**
+ * What is an Object Data Modeling (ODM) library?
+ * Establishing a secure database connection using environment variables (`.env`).
+* **Lecture 11: Mongoose Schema and Model**
+ * Creating Schemas to define data structures.
+ * Setting up validation rules (e.g., `required`, `unique`, `default`).
+* **Lecture 12: CRUD Operations with MongoDB**
+ * Performing Create, Read, Update, and Delete operations using Mongoose methods.
 
-### **Lecture 4 – Express.js Basics**
+### Module 4: Middleware, Validation & Authentication (Lectures 13–16)
+* **Lecture 13: Middleware in Express**
+ * Understanding the `next()` callback function.
+ * Global vs. route-level middleware.
+ * Creating a custom logger middleware.
+* **Lecture 14: Input Validation**
+ * Guarding data integrity and sanitizing inputs.
+ * Custom validation logic vs. schema-level checks.
+* **Lecture 15: Basic Token Authentication**
+ * Understanding JWT (JSON Web Tokens).
+ * Creating custom authentication middleware to protect private API endpoints.
+* **Lecture 16: Error Handling & Environment Configuration**
+ * Gracefully handling server errors using `try-catch` blocks.
+ * Centralizing exception handling using Express error middleware.
+ * Securing sensitive configuration secrets with `dotenv`.
 
-* What is Express.js?
-* Why use Express?
-* Create first Express application
-* `app.listen()`
+### Module 5: Pagination & API Features (Lectures 17–18)
+* **Lecture 17: Pagination**
+ * Improving performance for large datasets using page and limit.
+ * Using Mongoose `skip()` and `limit()` methods.
+* **Lecture 18: Search and API Response Structure**
+ * Implementing simple search and filter queries.
+ * Standardizing JSON response structures for consistency.
 
----
-
-### **Lecture 5 – Routing**
-
-* What is routing?
-* HTTP methods: GET, POST, PUT, DELETE
-* Route parameters
-* Query parameters
-
----
-
-### **Lecture 6 – REST API Concepts**
-
-* What is REST?
-* What is a resource?
-* CRUD operations
-* HTTP status codes (200, 201, 400, 401, 404)
-
----
-
-### **Lecture 7 – Request Body and Postman**
-
-* `req.body`
-* `express.json()` middleware
-* Introduction to Postman
-* Testing POST and PUT requests
-
----
-
-### **Lecture 8 – Project Structure**
-
-* Why project structure is important
-* `routes`, `controllers`, and `config` folders
-* Keeping code clean and readable
-
----
-
-## 🗄️ Module 3: MongoDB & Mongoose (Lectures 9–12)
-
-### **Lecture 9 – MongoDB Basics**
-
-* What is a database?
-* What is NoSQL?
-* MongoDB vs SQL
-* MongoDB Atlas overview
-
----
-
-### **Lecture 10 – Mongoose Introduction**
-
-* What is Mongoose?
-* Connecting MongoDB with Node.js
-* Database connection file
-* Using `.env` for MongoDB URL
-
----
-
-### **Lecture 11 – Mongoose Schema and Model**
-
-* What is Schema?
-* What is Model?
-* Common data types
-* `required` and `default` fields
+### Module 6: Capstone Project (Lectures 19–20)
+* **Lectures 19–20: Task Management REST API**
+ * A full-stack ready backend application featuring user signup with OTP verification, user login, JWT-based authentication, and full CRUD routes for managing tasks.
 
 ---
 
-### **Lecture 12 – CRUD Operations with MongoDB**
-
-* Create documents
-* Read documents
-* Update documents
-* Delete documents
-
----
-
-## 🔐 Module 4: Middleware, Validation & Authentication (Lectures 13–16)
-
-### **Lecture 13 – Middleware**
-
-* What is middleware?
-* `req`, `res`, and `next`
-* Global vs route middleware
-* Logger middleware
-
----
-
-### **Lecture 14 – Validation**
-
-* Why validation is important
-* Manual validation
-* Mongoose built-in validation
-
----
-
-### **Lecture 15 – Authentication (Basic)**
-
-* What is authentication?
-* Token-based authentication (basic concept)
-* Creating authentication middleware
-* Protecting routes
-
----
-
-### **Lecture 16 – Error Handling & Environment Variables**
-
-* Error handling using `try–catch`
-* Central error handling middleware
-* Using `dotenv` for environment variables
-
----
-
-## 📊 Module 5: Pagination & API Improvement (Lectures 17–18)
-
-### **Lecture 17 – Pagination**
-
-* What is pagination?
-* `page` and `limit`
-* `skip()` and `limit()` in MongoDB
-* Returning pagination metadata
-
----
-
-### **Lecture 18 – Search and API Response Structure**
-
-* Search using query parameters
-* Filtering data
-* Standard API response format
-
----
-
-## 🧪 Module 6: Mini Project (Lectures 19–20)
-
-### **Lectures 19–20 – Mini Project: Task Management REST API with Authentication **
-
-#### Features:
-
-* User registration
-* User login
-* Authentication middleware
-* CRUD users
-* MongoDB with Mongoose
-* Pagination
-* Validation
-
-#### API Endpoints:
-
-```
-POST    /api/register
-POST    /api/login
-GET     /api/users
-GET     /api/users/:id
-PUT     /api/users/:id
-DELETE  /api/users/:id
-```
-
----
-
-## ✅ Final Outcome
-
-After completing this course, the student will be able to:
-
-* Build a complete REST API using Node.js and Express.js
-* Use MongoDB with Mongoose
-* Write clean and structured backend code
-* Implement authentication and validation
-* Add pagination and search
-* Test APIs using Postman
+## Prerequisites
+* A basic understanding of JavaScript (variables, functions, objects, and promises).
+* A text editor (VS Code is highly recommended).
+* Terminal / Command Line familiarity.
